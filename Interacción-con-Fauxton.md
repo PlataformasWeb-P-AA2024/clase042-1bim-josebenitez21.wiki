@@ -12,3 +12,6 @@ Podemos hacer la carga de data desde nuestro computador ya que refrenciara desde
 ### Ejemplo de comando a usar
 curl -d @datos.json -H "Content-type: application/json" -X POST http://127.0.0.1:5984/demo001/_bulk_docs
 ![imagen](https://github.com/PlataformasWeb-P-AA2024/clase042-1bim-josebenitez21/assets/92813843/49bd55ed-a5d2-4606-8193-00bb803c2bc0)
+### Resultado 
+![imagen](https://github.com/PlataformasWeb-P-AA2024/clase042-1bim-josebenitez21/assets/92813843/86b0ae29-ccba-4db8-a2cb-c21bfeae7f25)
+
